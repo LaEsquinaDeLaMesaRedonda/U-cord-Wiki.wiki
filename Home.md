@@ -131,22 +131,25 @@ PARA PODER conocer las inquietudes de mis estudiantes.
 </div>
 
 ## Diagrama entidad relación
+[Diagrama entidad relación](https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaEntidadesExtendido.jpg)
 
-<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-Cord/blob/main/img/DiagramaEntidadesExtendido.jpg" width="70%"> 
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaEntidadesExtendido.jpg" width="70%"> 
 
 ## Diagrama de clases
+[Diagrama de clases](https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaDeClases.jpg)
 
-<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-Cord/blob/main/img/DiagramaDeClases.jpg" width="70%"> 
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaDeClases.jpg" width="70%"> 
 
 ## Diagrama de componentes
+[Diagrama de componentes](https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaDeComponentes.jpg)
 
-<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-Cord/blob/main/img/DiagramaDeComponentes.jpg" width="70%"> 
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaDeComponentes.jpg" width="70%"> 
 
 ## Mockups
 
 [Mockups](https://miro.com/app/board/o9J_lwdzg9k=/)
 
-<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-Cord/blob/main/img/U-Cord.jpg" width="70%"> 
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/U-Cord.jpg" width="70%"> 
 
 ## Integrantes.
 
