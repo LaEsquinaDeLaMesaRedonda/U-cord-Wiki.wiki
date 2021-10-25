@@ -145,6 +145,11 @@ PARA PODER conocer las inquietudes de mis estudiantes.
 
 <img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaDeComponentes.jpg" width="70%"> 
 
+## Diagrama de despliegue
+[Diagrama de despliegue](https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaDeDespliegue.jpg)
+
+<img src="https://github.com/LaEsquinaDeLaMesaRedonda/U-cord-Wiki/blob/main/img/DiagramaDeDespliegue.jpg" width="70%"> 
+
 ## Mockups
 
 [Mockups](https://miro.com/app/board/o9J_lwdzg9k=/)
