@@ -51,15 +51,13 @@ Posicionando a U-Cord como una valiosa fuente de conocimiento universitario al a
   
 <!--START_SECTION:-->
 ```
-COMO usuario 
-QUIERO registrarme en U-Cord 
-PARA PODER hacer parte de un entorno de aprendizaje en tiempo real.
+COMO Usuario del sistema de U-Cord.     
+QUIERO Iniciar sesión en el sistema satisfactoriamente.     
+PARA PODER aportar o recibir conocimiento de las diferentes materias de la universidad, dependiendo del rol con el que estoy registrado.
 ```
 
 ### Requisitos
-* El correo a registar debe ser un correo valido
-* Para la creación de un password en el SIGN IN debe de tener 5 caracteres como mínimo.
-
+* Así como puedo iniciar sesión, debe haber una opción de cierre de sesión.
 <!--END_SECTION:-->
 
 </details>
@@ -69,10 +67,17 @@ PARA PODER hacer parte de un entorno de aprendizaje en tiempo real.
   
 <!--START_SECTION:-->
 ```
-COMO usuario 
-QUIERO inicar sesión en U-Cord 
-PARA PODER aportar o recibir conocimiento de las diferentes materias de mi carrera.
+COMO Usuario del sistema de U-Cord.       
+QUIERO registrarme en el sistema satisfactoriamente.       
+PARA PODER hacer parte de un entorno de aprendizaje en tiempo real.
 ```
+Se debe usar una fuente de datos básica para la autenticación de los usuarios, donde se registre principalmente, el usuario, rol, correo, contraseña y demás información necesaria.
+
+### Requisitos
+* El correo a registrar debe ser un correo valido y debe pertenecer a un dominio de la Escuela Colombiana de ingeniería.
+* Para la creación de un password en el SIGN IN debe de tener 5 caracteres como mínimo.
+* Se debe realizar una verificación de contraseña al momento de crearla (input contraseña, input verificación de contraseña)
+* La contraseña debe ser almacenada usando algún método que evite ser expuesta, incluso para un atacante con acceso a la base de datos.
 <!--END_SECTION:-->
 
 </details>
@@ -82,10 +87,14 @@ PARA PODER aportar o recibir conocimiento de las diferentes materias de mi carre
   
 <!--START_SECTION:-->
 ```
-COMO usuario 
-QUIERO personalizar mi perfil 
-PARA PODER diferenciarme de los demás.
+COMO Usuario del sistema de U-Cord
+QUIERO  Darme de baja
+PARA PODER Indicar que ya no sehace parte de una sala de estudio.
 ```
+### Requisitos
+* Se debe mostrar una ventana de confirmación antes de realizar el cambio definitivo.
+* Un estudiante solo se puede dar de baja a si mismo.
+
 <!--END_SECTION:-->
 
 </details>
@@ -95,10 +104,13 @@ PARA PODER diferenciarme de los demás.
   
 <!--START_SECTION:-->
 ```
-COMO administrador 
-QUIERO crear salas de estudio 
-PARA PODER reunir estudiantes.
+COMO  Administrador del sistema de U-Cord.        
+QUIERO registrar una nueva sala de estudio         
+PARA PODER Tener el control de que salas de estudios (materia) se encuentran en un plan de estudio.
 ```
+
+### Requisitos
+* El identificador de la sala de estudio (materia) es único y NO se debe de repetir.
 <!--END_SECTION:-->
 
 </details>
@@ -108,10 +120,13 @@ PARA PODER reunir estudiantes.
   
 <!--START_SECTION:-->
 ```
-COMO estudiante QUIERO 
-consultar y acceder mis salas de estudio 
-PARA PODER ayudar o ser ayudado.
+COMO Usuario del sistema de U-Cord.        
+QUIERO personalizar mi perfil de la plataforma.        
+PARA PODER diferenciarme de los demás.
 ```
+### Requisitos
+* Se debe permitir unicamente la modificacion de la foto de perfil y la contraseña del usuario del sistema.
+
 <!--END_SECTION:-->
 
 </details>
@@ -121,10 +136,12 @@ PARA PODER ayudar o ser ayudado.
   
 <!--START_SECTION:-->
 ```
-COMO profesor 
-QUIERO ser parte de las salas de estudio de las materias que dicto 
-PARA PODER conocer las inquietudes de mis estudiantes.
+COMO Usuario del sistema de U-Cord.            
+QUIERO  Compartir archivos  
+PARA PODER compartir informacion de interes con mi equipo de trabajo
 ```
+### Requisitos
+* Todos los usuarios pertenencientes a un grupo deben recibir el archivo en tiempo real.
 <!--END_SECTION:-->
 
 </details>
